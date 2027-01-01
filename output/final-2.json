@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-29",
+  "grid": [
+    "SIKH#S###",
+    "P###HORSE",
+    "U##B#C#T#",
+    "R##E#C#E#",
+    "SENATE#V#",
+    "###T#R#E#",
+    "###L###N#",
+    "#GREAVES#",
+    "###S#####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "SIKH",
+      "clue": "Faith associated with a tragic California temple",
+      "topic": "entertainment",
+      "source": {
+        "title": "One dead and five injured after California Sikh temple shooting",
+        "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "SPURS",
+      "clue": "London football club on the up",
+      "topic": "sports",
+      "source": {
+        "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "SOCCER",
+      "clue": "Global sport televised on Fox and Telemundo",
+      "topic": "sports",
+      "source": {
+        "title": "Top-Rated Television Networks: Ranking 2026\u2019s Winners and Losers",
+        "url": "https://variety.com/2026/tv/news/top-rated-channels-2026-tv-network-ratings-most-watched-1236982966/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "HORSE",
+      "clue": "Wild animal in a home-viewing title",
+      "topic": "entertainment",
+      "source": {
+        "title": "How To Watch Wild Horse Nine At Home",
+        "url": "https://www.slashfilm.com/2359470/how-watch-wild-horse-nine-home/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "STEVENS",
+      "clue": "Dana who emails fellow critics in a movie club",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Most Undersung Performances of the Year",
+        "url": "https://slate.com/culture/2026/12/club-kid-the-debut-a24-movie-best-2026.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "BEATLES",
+      "clue": "Legendary band getting a four-film cinematic event",
+      "topic": "entertainment",
+      "source": {
+        "title": "Pattie Boyd Meets Aimee Lou Wood Ahead of George Harrison Film in Beatles Biopic Series",
+        "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/pattie-boyd-meets-aimee-lou-wood-beatles-biopic-1235684933/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "SENATE",
+      "clue": "Chamber where lawmakers have missed pay raises",
+      "topic": "entertainment",
+      "source": {
+        "title": "Congress hasn't gotten a pay raise since 2009. Here's how much House and Senate lawmakers make.",
+        "url": "https://www.businessinsider.com/congress-members-salaries-pay-house-senate-2026-12",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "GREAVES",
+      "clue": "Pioneering Yorkshire arrows sensation",
+      "topic": "sports",
+      "source": {
+        "title": "Beau Greaves buzz inspiring new darts players, clubs say",
+        "url": "https://www.bbc.co.uk/news/articles/c3n001v128ero",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SPURS"
+        },
+        {
+          "word": "2D",
+          "guess": "SOCCER"
+        },
+        {
+          "word": "7A",
+          "guess": "GREAVES"
+        },
+        {
+          "word": "1A",
+          "guess": "SIKH"
+        },
+        {
+          "word": "3A",
+          "guess": "HORSE"
+        },
+        {
+          "word": "4D",
+          "guess": "STEVENS"
+        },
+        {
+          "word": "5D",
+          "guess": "BEATLES"
+        },
+        {
+          "word": "6A",
+          "guess": "SENATE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SIKH"
+        },
+        {
+          "word": "3A",
+          "guess": "HORSE"
+        },
+        {
+          "word": "4D",
+          "guess": "STEVENS"
+        },
+        {
+          "word": "5D",
+          "guess": "BEATLES"
+        },
+        {
+          "word": "6A",
+          "guess": "SENATE"
+        },
+        {
+          "word": "1D",
+          "guess": "SPURS"
+        },
+        {
+          "word": "2D",
+          "guess": "SOCCER"
+        },
+        {
+          "word": "7A",
+          "guess": "GREAVES"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SIKH"
+        },
+        {
+          "word": "1D",
+          "guess": "SPURS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": "HORSE"
+        },
+        {
+          "word": "4D",
+          "guess": "STEVENS"
+        },
+        {
+          "word": "5D",
+          "guess": "BEATLES"
+        },
+        {
+          "word": "6A",
+          "guess": "SENATE"
+        },
+        {
+          "word": "7A",
+          "guess": "GREAVES"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}
