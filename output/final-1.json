@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-28",
+  "grid": [
+    "GILDING#E",
+    "######A#G",
+    "S###O#R#G",
+    "T#M#D#F#E",
+    "A#A#I#I#R",
+    "D#RANGERS",
+    "I#V###L##",
+    "U#E###D##",
+    "MOLINA###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "GILDING",
+      "clue": "Darts player who defeated teenager Archie Self",
+      "topic": "sports",
+      "source": {
+        "title": "Anderson through but Self's dream run ends",
+        "url": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "GARFIELD",
+      "clue": "Actor who plays Sam Altman in 'Artificial'",
+      "topic": "entertainment",
+      "source": {
+        "title": "OpenAI employees are being invited to watch a roasting of their boss",
+        "url": "https://www.businessinsider.com/openai-artificial-movie-sam-altman-andrew-garfield-invites-employees-screening-2026-12",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "EGGERS",
+      "clue": "Director Robert known for the heinous 'Werwulf'",
+      "topic": "entertainment",
+      "source": {
+        "title": "5 Best Movies Like Werwulf",
+        "url": "https://www.slashfilm.com/2356330/best-movies-like-werwulf/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "STADIUM",
+      "clue": "New venue at the heart of Everton's crisis",
+      "topic": "sports",
+      "source": {
+        "title": "Everton owners at heart of crisis - but Moyes must also take blame",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "ODIN",
+      "clue": "The dog that survives in 'Heart of the Beast'",
+      "topic": "entertainment",
+      "source": {
+        "title": "Brad Pitt's 101-Minute Survival Movie Is Officially Paramount+'s Biggest Streaming Hit",
+        "url": "https://www.slashfilm.com/2358467/brad-pitt-survival-movie-heart-of-the-beast-streaming-paramount-plus/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "MARVEL",
+      "clue": "Studio behind 'Avengers: Doomsday'",
+      "topic": "entertainment",
+      "source": {
+        "title": "What Avengers: Doomsday's Box Office Means For Marvel's Secret Wars",
+        "url": "https://www.slashfilm.com/2357932/avengers-doomsday-box-office-marvel-secret-wars-meaning/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "RANGERS",
+      "clue": "Glasgow club that spent fortunes on the Ibrox project",
+      "topic": "sports",
+      "source": {
+        "title": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "MOLINA",
+      "clue": "Alfred who played Doc Ock in the MCU",
+      "topic": "entertainment",
+      "source": {
+        "title": "Spider-Man's Doctor Octopus Actor Alfred Molina Gives Update On His Marvel Future",
+        "url": "https://www.slashfilm.com/2358244/spider-man-doctor-octopus-actor-alfred-molina-marvel-future/",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GILDING"
+        },
+        {
+          "word": "4D",
+          "guess": "STADIUM"
+        },
+        {
+          "word": "7A",
+          "guess": "RANGERS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "GARFIELD"
+        },
+        {
+          "word": "3D",
+          "guess": "EGGERS"
+        },
+        {
+          "word": "5D",
+          "guess": "ODIN"
+        },
+        {
+          "word": "6D",
+          "guess": "DISNEY"
+        },
+        {
+          "word": "8A",
+          "guess": "MOLINA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "BRAMLEY"
+        },
+        {
+          "word": "7A",
+          "guess": "RANGERS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "BRAMLEY"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "7A",
+          "guess": "RANGERS"
+        },
+        {
+          "word": "8A",
+          "guess": "MOLINA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}
