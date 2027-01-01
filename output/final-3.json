@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-30",
+  "grid": [
+    "#P#M##O##",
+    "BANANAS##",
+    "#S#R##C##",
+    "#S#I##A#C",
+    "#P#O##R#I",
+    "#O###T##N",
+    "CRICKET#E",
+    "#T###C##M",
+    "####CHINA"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "PASSPORT",
+      "clue": "Travel document once required by FIFA for Northern Ireland",
+      "topic": "sports",
+      "source": {
+        "title": "Fifa said NI players needed British passport in 2006",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c8wyydpyw7gqo",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "MARIO",
+      "clue": "Mustachioed Nintendo hero rushed through a speedrun",
+      "topic": "entertainment",
+      "source": {
+        "title": "Beating Super Mario Bros. In Under 1 Minute",
+        "url": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "OSCAR",
+      "clue": "Academy Award statue associated with a campaigner's biopic",
+      "topic": "entertainment",
+      "source": {
+        "title": "Adoption rights campaigner Philomena Lee dies aged 93",
+        "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "BANANAS",
+      "clue": "Wildly chaotic descriptor for upcoming tech trends",
+      "topic": "current_affairs",
+      "source": {
+        "title": "If you think AI in 2026 was wild, get ready for 2027 to be 10x more bananas",
+        "url": "https://www.businessinsider.com/ai-predictions-2027-elad-gil-jack-clark-thomas-dohmke-2026-12",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "CINEMA",
+      "clue": "Big-screen industry seeing a French box office rebound",
+      "topic": "entertainment",
+      "source": {
+        "title": "French Box Office Rebounds In 2026 As Admissions Hit 190M; \u2018Spider-Man: Brand New Day\u2019 & \u2018The \u2018Odyssey\u2019 Top Chart",
+        "url": "https://deadline.com/2026/12/french-box-office-rebounds-2026-admissions-190m-1237260065/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 6,
+      "answer": "TECH",
+      "clue": "Sector facing an AI-driven makeover",
+      "topic": "entertainment",
+      "source": {
+        "title": "Box CEO says tech companies are about to look 'entirely different'",
+        "url": "https://www.businessinsider.com/box-ceo-tech-companies-look-different-2027-2026-12",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "CRICKET",
+      "clue": "Test match sport thwarted by heavy downpours",
+      "topic": "sports",
+      "source": {
+        "title": "New Zealand denied historic Test series win over Australia by rain",
+        "url": "https://www.aljazeera.com/sports/2026/12/30/new-zealand-australia-third-test-drawn-rain-melbourne-cricket",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "CHINA",
+      "clue": "Nation greenlighting a sci-fi epic after early premiere drama",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dune to show in China after premiere cancelled over Dalai Lama row",
+        "url": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PASSPORT"
+        },
+        {
+          "word": "7A",
+          "guess": "CRICKET"
+        },
+        {
+          "word": "2D",
+          "guess": "MARIO"
+        },
+        {
+          "word": "3D",
+          "guess": "OSCAR"
+        },
+        {
+          "word": "4A",
+          "guess": "BANANAS"
+        },
+        {
+          "word": "5D",
+          "guess": "CINEMA"
+        },
+        {
+          "word": "6D",
+          "guess": "TECH"
+        },
+        {
+          "word": "8A",
+          "guess": "CHINA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MARIO"
+        },
+        {
+          "word": "3D",
+          "guess": "OSCAR"
+        },
+        {
+          "word": "5D",
+          "guess": "CINEMA"
+        },
+        {
+          "word": "6D",
+          "guess": "TECH"
+        },
+        {
+          "word": "8A",
+          "guess": "CHINA"
+        },
+        {
+          "word": "1D",
+          "guess": "PASSPORT"
+        },
+        {
+          "word": "4A",
+          "guess": "BANANAS"
+        },
+        {
+          "word": "7A",
+          "guess": "CRICKET"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "BANANAS"
+        },
+        {
+          "word": "1D",
+          "guess": "PASSPORT"
+        },
+        {
+          "word": "2D",
+          "guess": "MARIO"
+        },
+        {
+          "word": "3D",
+          "guess": "OSCAR"
+        },
+        {
+          "word": "5D",
+          "guess": "CINEMA"
+        },
+        {
+          "word": "6D",
+          "guess": "TECH"
+        },
+        {
+          "word": "7A",
+          "guess": "CRICKET"
+        },
+        {
+          "word": "8A",
+          "guess": "CHINA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}
